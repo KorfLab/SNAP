@@ -128,7 +128,7 @@ zoeFeatureTable zoeNewFeatureTable (const char * def, const zoeFeatureVec vec) {
 }
 
 zoeFeatureTable zoeReadFeatureTable (FILE * stream) {
-	char            c;
+	int             c;
 	char            * def;
 	int             size, i;
 	zoeFeature      f  = NULL;
